@@ -4,7 +4,10 @@ I found that telemetry implementation on cleanflight described here https://gith
 Since I don't want to do that mod, I considered building an external interface between my flight controller and the receiver.
 I look at this one (http://www.multiwii.com/forum/viewtopic.php?f=8&t=4507), but instead of dealing with discrete components and a small board, I build my own circuit with one IC. I used the 74HC240.
 
+Here is the schematic:
 ![Schematic](https://github.com/sguarin/sguarin/blob/master/mysmartport/smart2uart.png)
+
+The 1 wire bus is pulled down with a resistors divider on the XR series receivers. So only high levels should be written on the bus.
 
 I added on cleanflight this code
 ```
