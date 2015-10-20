@@ -9,7 +9,9 @@ Here is the schematic:
 
 The 1 wire bus is pulled down with a resistors divider on the XR series receivers. So only high levels should be written on the bus.
 
-I added on cleanflight this code
+I added this configuration statement to get the UART configured to work with the interface.
+
 ```
-set telemetry_smart_port_2wire  = 0
+set telemetry_smart_port_2wire  = 1
 ```
+
