@@ -12,6 +12,7 @@ The 1 wire bus is pulled down with a resistor divider inside the XR series recei
 ## The build
 ![Build](https://github.com/sguarin/sguarin/blob/master/mysmartport/build.jpg)
 
+## The code
 I added this configuration statement to get the UART configured to work with the interface.
 
 ```
