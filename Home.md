@@ -6,6 +6,7 @@ I look at this one (), but instead of dealing with discrete components and a sma
 
 ![Schematic](https://github.com/sguarin/sguarin/blob/master/mysmartport/smart2uart.png)
 
+I added on cleanflight this code
 ```
-set frsky_vfas_precision  = 0
+set telemetry_smart_port_2wire  = 0
 ```
